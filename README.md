@@ -4,7 +4,7 @@
 
 The primary engineering focus is making the streaming system **observable, replayable, and recoverable**, so engineers can quickly understand what is happening across the pipeline as continuous frames move from ingestion through inference, event processing, persistence, and analytics.
 
-**Portfolio repository maintained by Aarjav Jain**
+**Built by Rishi Bharadwaj Baru and Aarjav Jain**
 
 <p align="center">
   <img src="docs/assets/demo-preview.gif" alt="RoadWatch streaming and observability demo" width="860" />
